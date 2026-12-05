@@ -1,4 +1,4 @@
-# ESDB26_G6 - Telco Customer Churn Analysis
+# ESDB26_06 - Telco Customer Churn Analysis
 
 This project addresses customer churn prediction and retention management using the **Telco Customer Churn** dataset. The goal is to build a machine learning pipeline that classifies existing customers as *Churned* vs. *Stayed* and prioritizes retention interventions based on estimated churn risk.
 
