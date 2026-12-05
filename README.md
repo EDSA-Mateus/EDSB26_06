@@ -66,12 +66,12 @@ pip install -r requirements.txt
  
 ### 2.2. Run the app (uses the model already saved in `models/`)
 
-From the project root (the folder that contains `app.py`, `app/` and `src/`):
+From the project root (the folder that contains `run_app.py`, `app/` and `src/`):
  
 ```bash
-python app.py
+python run_app.py
 # or, equivalently
-python -m app
+python -m run_app
 ```
  
 Open the address printed in the terminal (by default <http://127.0.0.1:7860>).
@@ -113,7 +113,7 @@ Re-running notebook 04 overwrites the files in `models/` (the previous version i
 ```text
 EDSB26_G6/
 │
-├── app.py                         # Starts the app (python app.py); the app itself is in app/
+├── run_app.py                         # Starts the app (python app.py); the app itself is in app/
 ├── teste_lista.csv                # Example customer list for the app (20 test customers)
 ├── requirements.txt
 ├── README.md
@@ -383,7 +383,7 @@ is monotonic, so it changes neither the ranking nor the metrics.
 ## 10. The decision-support app
 
 ```
-python app.py      # or: python -m app — opens a local address, usually http://127.0.0.1:7860
+python run_app.py      # opens a local address, usually http://127.0.0.1:7860
 ```
 
 **Code organisation.** `app.py` only starts the app; the app itself lives in the `app/` folder, one file per job
