@@ -54,7 +54,7 @@ At the chosen threshold the model catches **71% of the customers who leave**; of
 ```bash
 git clone <repository-url>
  
-python -m venv .venv
+python -3.13 -m venv .venv
 # Windows
 .venv\Scripts\activate
 # macOS / Linux
